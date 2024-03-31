@@ -33,7 +33,7 @@ name = t.taxid2name(tid)
 or, run as a standalone converter:
 
 ```sh
-$ detaxa query -i 2697049
+$ detaxa taxid 2697049
 ```
 
 ## Functionality
